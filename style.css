@@ -54,11 +54,12 @@ body {
 }
 #vowel_btn{
    border: none;
-   background-color: rgb(155, 153, 153);
+  
     cursor: pointer;
     padding: 10px 15px;
     border-radius: 10px;
 }
 #vowel_btn:hover{
-background-color:#4c6ef5; ;
+background-color:rgb(56, 56, 56);
+color: white;
 }
